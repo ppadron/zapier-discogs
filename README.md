@@ -1,6 +1,6 @@
 # Zapier Discogs (Private)
 
-Private Zapier Platform CLI integration for [Discogs](https://www.discogs.com/). Covers collector, marketplace seller, and catalog workflows. Auth uses a Discogs **personal access token**.
+Private Zapier Platform integration for [Discogs](https://www.discogs.com/). Covers collector, marketplace seller, and catalog workflows. Auth uses a Discogs **personal access token**.
 
 This app is meant to stay private (not listed in the Zapier App Directory).
 
