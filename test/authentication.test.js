@@ -11,6 +11,10 @@ describe('authentication', () => {
     assert.ok(fields.some((f) => f.key === 'access_token' && f.required));
   });
 
+  it('labels connections with the Discogs username from the auth test', () => {
+    assert.strictEqual(App.authentication.connectionLabel, '{{username}}');
+  });
+
   it('tests identity when DISCOGS_ACCESS_TOKEN is set', async function () {
     zapier.tools.env.inject();
     const token = process.env.DISCOGS_ACCESS_TOKEN || process.env.access_token;

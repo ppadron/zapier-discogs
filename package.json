@@ -1,6 +1,6 @@
 {
   "name": "zapier-discogs",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Private Zapier integration for Discogs (collector, marketplace, catalog)",
   "main": "index.js",
   "scripts": {

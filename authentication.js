@@ -20,5 +20,5 @@ module.exports = {
     },
   ],
   test: testAuth,
-  connectionLabel: '{{json.username}}',
+  connectionLabel: '{{username}}',
 };
