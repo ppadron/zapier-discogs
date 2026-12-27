@@ -98,3 +98,7 @@ npm run validate
 ## Versioning
 
 Bump `version` in `package.json`, then `npx zapier-platform push` to publish a new private version.
+
+## License
+
+MIT. See [LICENSE](LICENSE). Use of the Discogs API remains subject to Discogs’ own terms.
