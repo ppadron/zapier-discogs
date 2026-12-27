@@ -1,21 +1,9 @@
-const { apiUrl } = require('../lib/request');
 const { getUsername } = require('../lib/identity');
-const { flattenWantlistItem } = require('../lib/format');
+const { fetchRecentWantlistItems } = require('../lib/wantlist');
 
 const perform = async (z, bundle) => {
   const username = await getUsername(z, bundle);
-
-  const response = await z.request({
-    url: apiUrl(`/users/${encodeURIComponent(username)}/wants`),
-    params: {
-      per_page: 50,
-      page: 1,
-    },
-  });
-
-  // Prefer newest-looking items first when date_added is present.
-  const items = (response.data.wants || []).map(flattenWantlistItem);
-  return items.sort((a, b) => String(b.date_added || '').localeCompare(String(a.date_added || '')));
+  return fetchRecentWantlistItems(z, username);
 };
 
 module.exports = {
@@ -34,7 +22,7 @@ module.exports = {
       rating: 0,
       notes: '',
       date_added: '2024-01-15T12:00:00-08:00',
-      title: "Nevermind",
+      title: 'Nevermind',
       year: 1991,
       artists: 'Nirvana',
       labels: 'DGC',
@@ -46,7 +34,7 @@ module.exports = {
       resource_url: 'https://api.discogs.com/releases/249504',
     },
     outputFields: [
-      { key: 'id', label: 'Release ID' },
+      { key: 'id', label: 'Release ID', primary: true },
       { key: 'release_id', label: 'Release ID (numeric)' },
       { key: 'title', label: 'Title' },
       { key: 'artists', label: 'Artists' },

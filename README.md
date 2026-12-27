@@ -69,7 +69,7 @@ Requires a Zapier developer login (creates `~/.zapierrc`; never commit it).
 
 ```bash
 npx zapier-platform login
-npx zapier-platform register "Discogs (Private)"   # once per repo; writes .zapierapprc
+npx zapier-platform register "Discogs"   # once per repo; writes .zapierapprc
 npx zapier-platform push
 ```
 

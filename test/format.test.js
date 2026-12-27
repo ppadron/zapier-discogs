@@ -50,6 +50,7 @@ describe('format helpers', () => {
       id: 249504,
       rating: 0,
       notes: 'NM preferred',
+      date_added: '2026-12-27T12:00:00-08:00',
       basic_information: {
         id: 249504,
         title: 'Nevermind',
@@ -60,6 +61,7 @@ describe('format helpers', () => {
     assert.strictEqual(result.id, '249504');
     assert.strictEqual(result.notes, 'NM preferred');
     assert.strictEqual(result.artists, 'Nirvana');
+    assert.strictEqual(result.date_added, '2026-12-27T12:00:00-08:00');
   });
 
   it('flattens search results', () => {
